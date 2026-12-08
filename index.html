@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MICROSENSE – Optical Microplastic Screening Dashboard</title>
+<meta name="claude:search" content="MICROSENSE is a demo IoT monitoring dashboard for a proposed ESP32 optical microplastic screening device. Run simulated live sensor readings, analyze water samples, review history and analytics, and export PDF reports. Resembles an environmental monitoring SaaS console. All data is simulated.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<aside id="sb"><div class="logo">MICROSENSE<small>Optical Microplastic Screening</small></div><nav id="nav"></nav></aside>
+<div id="main"><header id="top"><button id="ham" onclick="$('#sb').classList.toggle('open')">☰</button><h1 id="ttl"></h1>
+<span id="conn"></span><span class="badge" id="dm">DEMO SIMULATION MODE</span><span class="mu" id="clock"></span>
+<button class="s" onclick="showNotes()">🔔<sup id="nb"></sup></button><button class="s" onclick="modal('<h3>Profile</h3><p>Demo user – Project presentation account.</p>')">👤</button></header>
+<main id="pg"></main></div><div id="modal" onclick="if(event.target.id=='modal')this.style.display='none'"><div class="card" id="mb"></div></div><div id="toast"></div>
+<script src="js/core.js"></script>
+<script src="js/hardware.js"></script>
+<script src="js/history.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body></html>
